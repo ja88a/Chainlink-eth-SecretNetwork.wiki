@@ -1,16 +1,16 @@
 
-## Chainlink Oracles Bridge to Secret Network
+# Chainlink Oracles Bridge to Secret Network
 
-### What’s the point of the submission?
+## What’s the point of the submission?
 Having [Chainlink oracles data](https://data.chain.link/) available in [Secret Network](https://scrt.network/).
 Providing Secret Network contracts access to Chainlink Oracle data, without reimplementing the Chainlink solution on top of the Secret Network.
 
-### Why Secret Network?
+## Why Secret Network?
 Secret is the network of choice because of its privacy-preserving model and huge potentials in terms of smart apps with real added-value. 
 Such a community-supported solution can be made sustainable because service fees can be collected and be fair with the Chainlink tokenonomics: access to oracle privatized data can be paid using secretLINK tokens, a supported SNIP-20 wrap and peg-in of LINK tokens, and access to Chainlink oracles on chain can be paid using LINK tokens.
 Secret is a Level1 Proof-of-Stake network backed by the TenderMint BFT consensus engine and the Cosmos SDK, where contracts are executed in a Trusted Execution Environment. It is fast and reliable.
 
-### What problem does it solve?
+## What problem does it solve?
 Having existing or new Chainlink trusted oracle data feeds accessible by Secret Network dApps
 Easily benefit from the already existing and trusted data feeds, their reliablity & safety
 	* without requiring building new complex Chainlink Node jobs, adapted to CosmWasm contracts
@@ -47,7 +47,11 @@ Efficiency: on edge technological (PoS, serverless) and design (modularity, task
 ### How useful would the project be in the real world?
 Accessing trusted off-chain data on chains, Chainlink core business.
 
-### Considered options
+## Solution Overview
+An overview of actual solution's implementation:
+
+
+## Considered options
 What was considered, and why option 2 was taken in the context of this hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts 
