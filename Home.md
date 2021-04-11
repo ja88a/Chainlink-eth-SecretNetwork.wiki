@@ -1,5 +1,7 @@
 
 # Chainlink Oracles Bridge to Secret Network
+![](https://upload.wikimedia.org/wikipedia/commons/4/4d/Chainlink_logo.jpg)
+![](https://scrt.network/assets/static/secretnetwork-logo-primary-black.82a2fbd.f04016773ef2d9632b791f0d202e4250.svg)
 
 ## What’s the point of the submission?
 Having [Chainlink oracles data](https://data.chain.link/) available in [Secret Network](https://scrt.network/).
@@ -48,8 +50,8 @@ Efficiency: on edge technological (PoS, serverless) and design (modularity, task
 Accessing trusted off-chain data on chains, Chainlink core business.
 
 ## Solution Overview
-An overview of actual solution's implementation:
-
+Overview of actual solution implementation:
+![](https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png)
 
 ## Considered options
 What was considered, and why option 2 was taken in the context of this hackathon:
