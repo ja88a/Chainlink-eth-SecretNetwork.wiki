@@ -1,8 +1,8 @@
 
 # Chainlink Oracles Bridge to Secret Network
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Chainlink_logo.jpg" alt="Chainlink logo" width="50%"/>
-<img src="https://scrt.network/assets/static/secretnetwork-logo-primary-black.82a2fbd.f04016773ef2d9632b791f0d202e4250.svg" alt="Secret Network logo" width="30%"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Chainlink_logo.jpg" alt="Chainlink logo" width="40%"/>
+<img src="https://scrt.network/assets/static/secretnetwork-logo-primary-black.82a2fbd.f04016773ef2d9632b791f0d202e4250.svg" alt="Secret Network logo" width="40%"/>
 
 ## What’s the point of the submission?
 Having [Chainlink oracles data](https://data.chain.link/) available in [Secret Network](https://scrt.network/).
