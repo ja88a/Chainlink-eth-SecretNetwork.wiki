@@ -63,10 +63,10 @@ Overview of actual solution implementation:
 <img src="https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png" alt="Solution Overview" width="100%"/>
 
 There are 4 main components addressed in this project:
-1. an Ethereum Network client: to pull Chainlink contracts data, or listen to their emitted events
-2. a Secret Network client that reports the Eth contract data updates to its counterpart Secret oracle contract
-3. the bridging service of Ethereum contract changes towards Secret contracts, events based for triggering it and others on demand only
-4. the dedicated Secret contracts that gets updated by the offchain service and their data consumed by other contracts
+1. an Ethereum network Client: to pull Chainlink contracts data, or listen to their emitted events
+2. the bridging service of Ethereum contract changes towards Secret contracts, events based for triggering it and others on demand only
+3. a Secret Network Client that reports contract data updates to Secret oracle contract
+4. the dedicated Secret contracts that get updated by the offchain service, and their data are consumed by other contracts
 
 ## Considered alternative options
 What was considered, and why option 2 was taken in the context of this hackathon:
