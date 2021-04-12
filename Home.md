@@ -72,13 +72,13 @@ There are 4 main components addressed in this project:
 What was considered, and why option 2 was taken in the context of this hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts
-a. protocols: Chainlink node jobs' talking to SN instead of Ethereum
-b. contracts: 
-1. iterative migration from Solidity to Rust programming languages
-2. different libs and APIs between ETH and CosmWasm
-3. many different contracts, patterns & techniques
-c. complete fork shall be opted since keeping the 2 implementations in synch would be costly / isnt realistic
-d. consists in re-basing the Chainlink on-chain integration, on top of Cosmos (/SecretNetwork)
+  - protocols: Chainlink node jobs' talking to SN instead of Ethereum
+  - contracts: 
+    - iterative migration from Solidity to Rust programming languages
+    - different libs and APIs between ETH and CosmWasm
+  - many different contracts, patterns & techniques
+  - complete fork shall be opted since keeping the 2 implementations in synch would be costly / isnt realistic
+  - consists in re-basing the Chainlink on-chain integration, on top of Cosmos (/SecretNetwork)
 
 2. Import ERC-20 oracle contracts' data into SNIP-20 oracle contracts
 a. act as an ETH ERC-20 contract querying an oracle contract's data
