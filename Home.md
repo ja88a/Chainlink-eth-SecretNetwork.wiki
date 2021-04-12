@@ -95,7 +95,7 @@ What other solutions were considered, and why option 2 was taken for the hackath
    - BandChain is on Cosmos, and Cosmos IBC taking off
 
 
-## What's next for Chainlink Oracles Bridge to Secret Network
+## What's next
 
 Finalizing a v1 of the solution is the priority: clean deployment, fault-tolerant integration among the many different services, review with peers and promotion of the service put on the table for the Secret community. 
 
