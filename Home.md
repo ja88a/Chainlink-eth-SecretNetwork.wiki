@@ -62,7 +62,7 @@ Accessing trusted off-chain data on chains: Chainlink core business. Plus benefi
 Overview of actual solution implementation:
 <img src="https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png" alt="Solution Overview" width="100%"/>
 
-## Considered options
+## Considered alternative options
 What was considered, and why option 2 was taken in the context of this hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts 
