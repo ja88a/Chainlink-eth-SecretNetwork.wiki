@@ -10,9 +10,10 @@ Providing Secret Network contracts access to Chainlink Oracle data, without reim
 
 ## Why Secret Network?
 Secret is the network of choice because of its privacy-preserving model and huge potentials in terms of smart apps with real added-value. 
-Such a community-supported solution can be made sustainable because service fees can be collected and be fair with the Chainlink tokenonomics: access to oracle privatized data can be paid using secretLINK tokens, a supported SNIP-20 wrap and peg-in of LINK tokens, and access to Chainlink oracles on chain can be paid using LINK tokens.
 
-Secret is a Level1 Proof-of-Stake network backed by the TenderMint BFT consensus engine and the Cosmos SDK, where contracts are executed in a Trusted Execution Environment. It is fast and reliable.
+Such a community-supported solution can be made sustainable because service fees can be collected and be fair with the Chainlink tokenomics: access to oracle privatized data can be paid using secretLINK tokens, a supported SNIP-20 wrap and peg-in of LINK tokens, and access to Chainlink oracles on chain can be paid using LINK tokens.
+
+Secret is a Level1 Proof-of-Stake network (PoS) backed by the Tendermint BFT consensus engine and the Cosmos SDK + chains, where contracts are executed in Trusted Execution Environments (TEE). It is fast, has low costs and is reliable. 
 
 ## What problem does it solve?
 Having existing or new Chainlink trusted oracle data feeds accessible by Secret Network dApps
