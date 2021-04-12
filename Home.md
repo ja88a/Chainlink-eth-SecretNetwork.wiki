@@ -4,7 +4,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Chainlink_logo.jpg" alt="Chainlink logo" width="40%"/>
 <img src="https://scrt.network/assets/static/secretnetwork-logo-primary-black.82a2fbd.f04016773ef2d9632b791f0d202e4250.svg" alt="Secret Network logo" width="40%"/>
 
-## What’s the point of the submission?
+## What’s the point of this project submission?
 Having [Chainlink oracles data](https://data.chain.link/) available in [Secret Network](https://scrt.network/).
 Providing Secret Network contracts access to Chainlink Oracle data, without reimplementing the Chainlink solution on top of the Secret Network.
 
@@ -16,19 +16,19 @@ Such a community-supported solution can be made sustainable because service fees
 Secret is a Level1 Proof-of-Stake network (PoS) backed by the Tendermint BFT consensus engine and the Cosmos SDK + chains, where contracts are executed in Trusted Execution Environments (TEE). It is fast, has low costs and is reliable. 
 
 ## What problem does it solve?
-Having existing or new Chainlink trusted oracle data feeds accessible by Secret Network dApps
+Having existing or new Chainlink trusted oracle data feeds made accessible to Secret Network dApps
 
 Easily benefit from the already existing and trusted data feeds, their reliablity & safety
 * without requiring building new complex Chainlink Node jobs, adapted to CosmWasm contracts
 * without having to port ETH Solidity contracts to CosmWasm Rust contracts, and maintain them to catch up with evolutions made on ETH side. I consider that dev power far beyond the reach of an isolated dev team
 
-Complex jobs and contracts mean actual advanced Chainlink solutions like flux and off-chain aggregator against proxy contracts, not the simple 1 Node Job for 1 External Adapter towards 1 oracle and 1 data contract. Considering that the latter option doesn't offer much reliability. Meaning the Chainlink model might look simple to implement or port at first glance, then you realize that it deals with a huge technical and social ecosystem, with its inherent complexity, to make the solution worth integrating with, aka sleeping tight on data continuously consumed by dApps.
+Complex jobs and contracts mean actual advanced Chainlink solutions like off-chain flux aggregator against proxy contracts, not the simple 1 Node Job for 1 External Adapter towards 1 oracle and 1 data contract. Considering that the latter option doesn't offer much reliability. Meaning the Chainlink model might look simple to implement or port at first glance, then you realize that it deals with a huge technical and social ecosystem, with its inherent complexity, to make the solution worth integrating with, aka sleeping tight on data continuously consumed by dApps.
 
-If new and serious data feeds are required, then have them supported by the proven Chainlink solution, on other well-integrated chains, and relay them in Secret Network.
+If new and serious data feeds are required, then have them supported by the proven Chainlink solution, on other well-integrated chains, and relay them to Secret Network.
 
 The aim of this Chainlink bridge solution is actually not about addressing the need for data changing on high frequencies, as many DEX apps would require. However being aligned with actual Chainlink price feeds' heart beat is easily supported.
 
-Another consideration: Other Cosmos dev teams, like Binance DEX or Kava on Binance Smart Chain, are implementing a porting of Chainlink Node jobs & contracts on Cosmos. Once the Inter-BlockChains (IBC) protocol will be effectively in production and adopted, their Chainlink-based oracle data can spread across Cosmos-based networks such as Secret Network. This Chainlink bridge could then be deprecated by these competing solutions' cost and sustainability.
+Another consideration: Other Cosmos dev teams, like Binance DEX or Kava on Binance Smart Chain, are porting Chainlink Node jobs & contracts on Cosmos. Once the Inter-BlockChains (IBC) protocol will be effectively in production and adopted, their Chainlink-based oracle data can be spread across Cosmos-based networks such as Secret Network. This Chainlink bridge could then be deprecated by these competing solutions, depending on their cost / Secret apps sustainability.
 
 ### How does it make life better for others?
 The solution enables to create new off-chain oracle contracts from existing Chainlink data feed: spotted on the Ethereum network, and BSC later on.
