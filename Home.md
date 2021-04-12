@@ -33,6 +33,7 @@ Another consideration: Other Cosmos dev teams, like Binance DEX or Kava on Binan
 
 ### How does it make life better for others?
 The solution enables to create new off-chain oracle contracts from existing Chainlink data feed: spotted on the Ethereum network, and BSC later on.
+
 There are many tools, e.g. Chainlink [Data](https://data.chain.link/), [Market](https://market.link/search/feeds), enabling to discover the existing oracle feeds and get their access info, i.e. the deployed contract address to be queried.
 Community users, network apps developers and admin can then request for.
 
@@ -47,8 +48,8 @@ Unfortunately not. Except benefiting from reliable off-chain data for the Secret
 ### Does it promote economic fairness, transparency, and efficiency?
 Fairness:
 * the fact of enabling to avoid actual Ethereum network fees by running on alternative by still benefiting from the Chainlink solution
-* the fact of being fair with Chainlink by participating to their tokenonomics
-* the fact of addressing a low-consumption solution, via serverless-based deployment and moderated/aggregated continuous watch to limit data centers usage to their minimum
+* the fact of being fair with Chainlink by participating to their tokenomics
+* the fact of addressing a low-consumption solution, via serverless-based deployment + event-based triggering architecture, and moderated continuous watch
 
 Transparency:
 * open source code of all the modules part of the data provisioning chain: web services & contracts
@@ -63,14 +64,14 @@ Accessing trusted off-chain data on chains: Chainlink core business. Plus benefi
 Overview of actual solution implementation:
 <img src="https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png" alt="Solution Overview" width="100%"/>
 
-There are 4 main components addressed in this project:
+There are 4 main components addressed in this solution:
 1. an Ethereum network Client: to pull Chainlink contracts data, or listen to their emitted events
 2. the bridging service of Ethereum contract changes towards Secret contracts, events based for triggering it and others on demand only
 3. a Secret Network Client that reports contract data updates to Secret oracle contract
 4. the dedicated Secret contracts that get updated by the offchain service, and their data are consumed by other contracts
 
 ## Considered alternative options
-What was considered, and why option 2 was taken in the context of this hackathon:
+What was considered, and why option 2 was taken for the hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts
    - protocols: Chainlink node jobs' talking to SN instead of Ethereum
