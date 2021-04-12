@@ -47,7 +47,7 @@ Transparency:
 Efficiency: on edge technological (PoS, serverless) and design (modularity, tasks and workload dispatching) choices are made to lower down the service consumption as much as possible
 
 ### How useful would the project be in the real world?
-Accessing trusted off-chain data on chains, Chainlink core business.
+Accessing trusted off-chain data on chains: Chainlink core business.
 
 ## Solution Overview
 Overview of actual solution implementation:
