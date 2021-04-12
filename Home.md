@@ -60,18 +60,20 @@ Efficiency: on edge technological (PoS, serverless) and design (modularity, task
 ### How useful would the project be in the real world?
 Accessing trusted off-chain data on chains: Chainlink core business. Plus benefiting from a privacy-preserving smart contract model.
 
-## Solution Overview
+## Solution 
+### Overview
 Overview of actual solution implementation:
 <img src="https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png" alt="Solution Overview" width="100%"/>
 
+### Addressed modules
 There are 4 main components addressed in this solution:
 1. an Ethereum network Client: to pull Chainlink contracts data, or listen to their emitted events
 2. the bridging service of Ethereum contract changes towards Secret contracts, events based for triggering it and others on demand only
 3. a Secret Network Client that reports contract data updates to Secret oracle contract
 4. the dedicated Secret contracts that get updated by the offchain service, and their data are consumed by other contracts
 
-## Considered alternative options
-What was considered, and why option 2 was taken for the hackathon:
+### Considered alternative options
+What other solutions were considered, and why option 2 was taken for the hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts
    - protocols: Chainlink node jobs' talking to SN instead of Ethereum
@@ -91,3 +93,16 @@ What was considered, and why option 2 was taken for the hackathon:
    - An occasion for an Oracle solution to benefit from the SN contracts' data privacy to protect & monetize them using a different model than current CL one
    - huge work/challenge. sounds like reinventing the wheel, for geniuses having time ahead.
    - BandChain is on Cosmos, and Cosmos IBC taking off
+
+
+## What's next for Chainlink Oracles Bridge to Secret Network
+
+Finalizing a v1 of the solution is the priority: clean deployment, fault-tolerant integration among the many different services, review with peers and promotion of the service put on the table for the Secret community. 
+
+A Web Admin interface is also a must-have. It should pertain the ease of using that solution to integrate new data feeds, consisting in price or other types of assets/info feeds. 
+
+Interfacing with alternative networks than Ethereum, hosting Chainlink oracle contracts, will be addressed. This will assess the solution extensibility and its security by relying on different data services / sources.
+
+Then adaptation of the v1 depending on the demand, usage and sustainability.
+ 
+It is also considered to adopt a DAO approach to manage this service and share its benefits, if any. Another very interesting chapter.
