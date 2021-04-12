@@ -6,10 +6,11 @@
 
 ## What’s the point of this project submission?
 Having [Chainlink oracles data](https://data.chain.link/) available in [Secret Network](https://scrt.network/).
-Providing Secret Network contracts access to Chainlink Oracle data, without reimplementing the Chainlink solution on top of the Secret Network.
+
+Providing Secret Network contracts access to Chainlink Oracle data, without re-implementing the Chainlink off-&on-chain integrations on top of the Secret Network.
 
 ## Why Secret Network?
-Secret is the network of choice because of its privacy-preserving model and huge potentials in terms of smart apps with real added-value. 
+Secret is the network of choice because of its configurable privacy-preserving model and huge potentials in terms of smart apps with real added-value. 
 
 Such a community-supported solution can be made sustainable because service fees can be collected and be fair with the Chainlink tokenomics: access to oracle privatized data can be paid using secretLINK tokens, a supported SNIP-20 wrap and peg-in of LINK tokens, and access to Chainlink oracles on chain can be paid using LINK tokens.
 
