@@ -72,20 +72,20 @@ There are 4 main components addressed in this project:
 What was considered, and why option 2 was taken in the context of this hackathon:
 
 1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts
-  - protocols: Chainlink node jobs' talking to SN instead of Ethereum
-  - contracts: 
-    - iterative migration from Solidity to Rust programming languages
-    - different libs and APIs between ETH and CosmWasm
-  - many different contracts, patterns & techniques
-  - complete fork shall be opted since keeping the 2 implementations in synch would be costly / isnt realistic
-  - consists in re-basing the Chainlink on-chain integration, on top of Cosmos (/SecretNetwork)
+   - protocols: Chainlink node jobs' talking to SN instead of Ethereum
+   - contracts: 
+      - iterative migration from Solidity to Rust programming languages
+      - different libs and APIs between ETH and CosmWasm
+   - many different contracts, patterns & techniques
+   - complete fork shall be opted since keeping the 2 implementations in synch would be costly / isnt realistic
+   - consists in re-basing the Chainlink on-chain integration, on top of Cosmos (/SecretNetwork)
 
 2. Import ERC-20 oracle contracts' data into SNIP-20 oracle contracts
-a. act as an ETH ERC-20 contract querying an oracle contract's data
-b. report that result in a dedicated SN SNIP-20 Oracle data contract
-c. DApp SNIP-20 contracts can query the updated SNIP-20 Oracle data provider
+   - act as an ETH ERC-20 contract querying an oracle contract's data
+   - report that result in a dedicated SN SNIP-20 Oracle data contract
+   - DApp SNIP-20 contracts can query the updated SNIP-20 Oracle data provider
 
 3. Implement another Oracle solution based on Cosmos/Secret Network, different than the Chainlink solution
-a. An occasion for an Oracle solution to benefit from the SN contracts' data privacy to protect & monetize them using a different model than current CL one
-b. huge work/challenge. sounds like reinventing the wheel, for geniuses having time ahead.
-c. BandChain is on Cosmos, and Cosmos IBC taking off
+   - An occasion for an Oracle solution to benefit from the SN contracts' data privacy to protect & monetize them using a different model than current CL one
+   - huge work/challenge. sounds like reinventing the wheel, for geniuses having time ahead.
+   - BandChain is on Cosmos, and Cosmos IBC taking off
