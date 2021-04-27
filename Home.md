@@ -23,7 +23,7 @@ Easily benefit from the already existing and trusted data feeds, their reliablit
 * without requiring building new complex Chainlink Node jobs, adapted to CosmWasm contracts
 * without having to port ETH Solidity contracts to CosmWasm Rust contracts, and maintain them to catch up with evolutions made on ETH side. I consider that dev power far beyond the reach of an isolated dev team
 
-Complex jobs and contracts mean actual advanced Chainlink solutions like off-chain flux aggregator against proxy contracts, not the simple 1 Node Job for 1 External Adapter towards 1 oracle and 1 data contract. Considering that the latter option doesn't offer much reliability. Meaning the Chainlink model might look simple to implement or port at first glance, then you realize that it deals with a huge technical and social ecosystem, with its inherent complexity, to make the solution worth integrating with, aka sleeping tight on data continuously consumed by dApps.
+Complex jobs and contracts mean actual advanced Chainlink solutions like off-chain flux aggregator against proxy contracts, not the simple 1 Node Job for 1 External Adapter towards 1 oracle and 1 data contract. Considering that the latter option doesn't offer much reliability. Meaning the Chainlink model might look simple to implement or port at first glance, then you realize that it deals with a huge technical and socio-economic ecosystem, with its inherent complexity, to make the solution worth integrating with, aka sleeping tight on the data feeds continuously consumed by dApps.
 
 If new and serious data feeds are required, then have them supported by the proven Chainlink solution, on other well-integrated chains, and relay them to Secret Network.
 
