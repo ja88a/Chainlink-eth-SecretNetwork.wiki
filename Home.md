@@ -10,7 +10,7 @@ Having [Chainlink oracles data](https://data.chain.link/) available in [Secret N
 Providing Secret Network contracts access to Chainlink Oracle data, without re-implementing the Chainlink off-&on-chain integrations on top of the Secret Network.
 
 ## Why Secret Network?
-Secret is the network of choice because of its configurable privacy-preserving model and huge potentials in terms of smart apps with real added-value. 
+Secret is the network of choice because of its configurable privacy-preserving contract models and huge potentials in terms of smart apps with real added-values. Native privacy protection is a major key differentiating feature, and is unique, compared to actual inherent all-data-is-publicly-exposed for other blockchains supporting smart contracts.
 
 Such a community-supported solution can be made sustainable because service fees can be collected and be fair with the Chainlink tokenomics: access to oracle privatized data can be paid using secretLINK tokens, a supported SNIP-20 wrap and peg-in of LINK tokens, and access to Chainlink oracles on chain can be paid using LINK tokens.
 
@@ -27,15 +27,15 @@ Complex jobs and contracts mean actual advanced Chainlink solutions like off-cha
 
 If new and serious data feeds are required, then have them supported by the proven Chainlink solution, on other well-integrated chains, and relay them to Secret Network.
 
-The aim of this Chainlink bridge solution is actually not about addressing the need for data changing on high frequencies, as many DEX apps would require. However being aligned with actual Chainlink price feeds' heart beat is easily supported.
+The aim of this Chainlink bridge solution is actually not about addressing the need for data changing on high frequencies, as many DEX apps would require. However being aligned with actual Chainlink price feeds' update frequency can be easily supported.
 
 Another consideration: Other Cosmos dev teams, like Binance DEX or Kava on Binance Smart Chain, are porting Chainlink Node jobs & contracts on Cosmos. Once the Inter-BlockChains (IBC) protocol will be effectively in production and adopted, their Chainlink-based oracle data can be spread across Cosmos-based networks such as Secret Network. This Chainlink bridge could then be deprecated by these competing solutions, depending on their cost / Secret apps sustainability.
 
 ### How does it make life better for others?
 The solution enables to create new off-chain oracle contracts from existing Chainlink data feed: spotted on the Ethereum network, and BSC later on.
 
-There are many tools, e.g. Chainlink [Data](https://data.chain.link/), [Market](https://market.link/search/feeds), enabling to discover the existing oracle feeds and get their access info, i.e. the deployed contract address to be queried.
-Community users, network apps developers and admin can then request for.
+There are many tools, e.g. Chainlink [Data](https://data.chain.link/), [Market](https://market.link/search/feeds), enabling to discover the existing & available oracle feeds and get their necessary access info, i.e. the deployed contracts' address to be queried.
+Community users, network apps developers and admin can then request for their support/integration in Secret Network.
 
 Using a simple web interface the service providers can define 3 main info types for having a new oracle contract deployed in Secret Network (and watcher services integrating feed updates):
 1. the Secret oracle contract info, e.g. name, type, description, associated token pairs for a price feed, possible service fee, etc. Mostly consisting in public info so that the service can be discovered by any data consumer.
@@ -75,7 +75,7 @@ There are 4 main components addressed in this solution:
 ### Considered alternative options
 What other solutions were considered, and why option 2 was taken for the hackathon:
 
-1. re-implement the CL ERC-20 contracts in SN SNIP-20 contracts
+1. re-implement the CL ERC contracts into SN SNIP contracts
    - protocols: Chainlink node jobs' talking to SN instead of Ethereum
    - contracts: 
       - iterative migration from Solidity to Rust programming languages
@@ -84,10 +84,10 @@ What other solutions were considered, and why option 2 was taken for the hackath
    - complete fork shall be opted since keeping the 2 implementations in synch would be costly / isnt realistic
    - consists in re-basing the Chainlink on-chain integration, on top of Cosmos (/SecretNetwork)
 
-2. Import ERC-20 oracle contracts' data into SNIP-20 oracle contracts
-   - act as an ETH ERC-20 contract querying an oracle contract's data
-   - report that result in a dedicated SN SNIP-20 Oracle data contract
-   - DApp SNIP-20 contracts can query the updated SNIP-20 Oracle data provider
+2. Import ERC oracle contracts' data into SNIP oracle contracts
+   - act as an ETH ERC contract querying an oracle contract's data
+   - report that result in a dedicated SN SNIP Oracle data contract
+   - DApp SNIP contracts can query the updated SNIP Oracle data provider
 
 3. Implement another Oracle solution based on Cosmos/Secret Network, different than the Chainlink solution
    - An occasion for an Oracle solution to benefit from the SN contracts' data privacy to protect & monetize them using a different model than current CL one
