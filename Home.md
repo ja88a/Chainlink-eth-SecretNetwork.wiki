@@ -34,13 +34,13 @@ Another consideration: Other Cosmos dev teams, like Binance DEX or Kava on Binan
 ### How does it make life better for others?
 The solution enables to create new off-chain oracle contracts from existing Chainlink data feed: spotted on the Ethereum network, and BSC later on.
 
-There are many tools, e.g. Chainlink [Data](https://data.chain.link/), [Market](https://market.link/search/feeds), enabling to discover the existing & available oracle feeds and get their necessary access info, i.e. the deployed contracts' address to be queried.
+There are many discovery tools, e.g. Chainlink [Data](https://data.chain.link/), [Market](https://market.link/search/feeds), enabling to review existing & available oracle data feeds and get their necessary access info, i.e. the deployed contracts' address to be queried.
 Community users, network apps developers and admin can then request for their support/integration in Secret Network.
 
 Using a simple web interface the service providers can define 3 main info types for having a new oracle contract deployed in Secret Network (and watcher services integrating feed updates):
 1. the Secret oracle contract info, e.g. name, type, description, associated token pairs for a price feed, possible service fee, etc. Mostly consisting in public info so that the service can be discovered by any data consumer.
 2. the external data source: the target network and corresponding Chainlink contract address. OffChainAggregator contracts are the first target and will be supported out of the box. Custom target contract fields can eventually be set in an advanced mode. 
-3. the expected update frequency, i.e. corresponding service's watch mode. Either by continuously listening to the target contract events (if emitting events, e.g. AnswerUpdated) or via scheduled pull requests, a cron-based approach to query the contract data. Then contract value changes are reported to the corresponding Secret contract
+3. the expected update frequency, i.e. corresponding service's watch mode. Either by continuously listening to the target contract events (if emitting events, e.g. AnswerUpdated) or via scheduled pull requests, a cron-like approach to regularly query contracts data. Then data feed value changes are reported to the corresponding Secret contract.
 
 ### Does it address any current social or economic issues?
 Unfortunately not. Except benefiting from reliable off-chain data for the Secret dApps, that can support many use cases addressing social and economic issues, primarily based on their contracts' configurable privacy model.
@@ -65,12 +65,14 @@ Accessing trusted off-chain data on chains: Chainlink core business. Plus benefi
 Overview of actual solution implementation:
 <img src="https://github.com/ja88a/Chainlink-eth-SecretNetwork/blob/main/media/solution-overview_v1.png" alt="Solution Overview" width="100%"/>
 
-### Addressed modules
-There are 4 main components addressed in this solution:
-1. an Ethereum network Client: to pull Chainlink contracts data, or listen to their emitted events
-2. the bridging service of Ethereum contract changes towards Secret contracts, events based for triggering it and others on demand only
-3. a Secret Network Client that reports contract data updates to Secret oracle contract
-4. the dedicated Secret contracts that get updated by the offchain service, and their data are consumed by other contracts
+### Modules
+There are 4 main tech components composing this solution:
+1. Ethereum network clients: to pull Chainlink contracts data, or listen to their emitted events
+2. the main bridging service of Ethereum contract changes towards Secret contracts' update: with an event-driven architecture, minimum consensus support for validating any updates, highly available MS & cloud functions deployment
+3. Secret Network clients that report data feed updates to Secret oracle data contract
+4. Dedicated Secret contracts that get updated by the offchain service, and have their data are consumed/queried by other SNIP contracts
+
+Adding other client SDKs will be addressed, e.g. BSC for their Chainlink-based oracle data feeds, to augment the data feeds offering.
 
 ### Considered alternative options
 What other solutions were considered, and why option 2 was taken for the hackathon:
